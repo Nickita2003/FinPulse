@@ -1,0 +1,68 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-m) var(--space-l);
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.nav {
+  display: flex;
+  gap: var(--space-m);
+}
+
+.nav-link {
+  color: var(--color-muted);
+  text-decoration: none;
+  padding: var(--space-xs) var(--space-s);
+  border-radius: 8px;
+}
+
+.nav-link:hover {
+  color: var(--color-text);
+  background-color: var(--color-border);
+}
+
+.app-main {
+  flex: 1;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: var(--space-l);
+}
+
+.page-section {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-m);
+  padding: var(--space-l);
+}
+
+.page-section h2 {
+  margin-bottom: var(--space-s);
+}
+
+.page-section p {
+  color: var(--color-muted);
+}
+
+.logout-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: inherit;
+  font-family: inherit;
+}

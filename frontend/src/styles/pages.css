@@ -1,0 +1,356 @@
+/* Статистика на дашборде */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-m);
+  margin-bottom: var(--space-l);
+}
+
+.stat-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-m);
+  padding: var(--space-l);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.stat-card--accent {
+  border-color: var(--color-accent);
+}
+
+.stat-label {
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Последние операции */
+.recent-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+}
+
+.recent-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-m);
+  padding: var(--space-s) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.recent-item:last-child {
+  border-bottom: none;
+}
+
+.recent-date {
+  color: var(--color-muted);
+  font-size: 14px;
+  min-width: 60px;
+}
+
+.recent-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.recent-description {
+  font-weight: 500;
+}
+
+.recent-category {
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.recent-amount {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.amount-positive {
+  color: var(--color-accent);
+}
+
+.amount-negative {
+  color: #f87171;
+}
+
+/* Таблица транзакций */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table th,
+.data-table td {
+  padding: var(--space-s) var(--space-m);
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.data-table th {
+  color: var(--color-muted);
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.data-table td {
+  font-size: 15px;
+}
+
+.align-right {
+  text-align: right;
+}
+
+.badge {
+  display: inline-block;
+  background-color: var(--color-border);
+  color: var(--color-text);
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+/* Зона загрузки файла */
+.dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-s);
+  padding: var(--space-xl);
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-m);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+}
+
+.dropzone:hover {
+  border-color: var(--color-accent);
+  background-color: rgba(74, 222, 128, 0.05);
+}
+
+.dropzone-icon {
+  font-size: 48px;
+  color: var(--color-accent);
+}
+
+.dropzone-title {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.dropzone-hint {
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.dropzone-input {
+  display: none;
+}
+
+/* Отчёт об импорте */
+.report {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+}
+
+.report-row {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-s) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.report-row dt {
+  color: var(--color-muted);
+}
+
+.report-row dd {
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Аналитика по категориям */
+.category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+}
+
+.category-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.category-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+}
+
+.progress {
+  height: 8px;
+  background-color: var(--color-border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-accent), #22c55e);
+  transition: width 0.3s ease;
+}
+
+/* Формы авторизации */
+.auth-form {
+  max-width: 420px;
+  margin: var(--space-xl) auto;
+  padding: var(--space-xl);
+  background: linear-gradient(135deg, var(--color-surface) 0%, #1a2332 100%);
+  border-radius: var(--radius-m);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--color-border);
+}
+
+.auth-form h2 {
+  text-align: center;
+  margin-bottom: var(--space-l);
+  font-size: 28px;
+  background: linear-gradient(135deg, var(--color-accent), #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-m);
+  position: relative;
+}
+
+.form-field span {
+  color: var(--color-muted);
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-field input {
+  background-color: var(--color-bg);
+  border: 2px solid var(--color-border);
+  border-radius: 10px;
+  color: var(--color-text);
+  padding: 14px 16px;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.form-field input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.1);
+}
+
+.form-field input::placeholder {
+  color: var(--color-muted);
+  opacity: 0.6;
+}
+
+.btn {
+  background: linear-gradient(135deg, var(--color-accent) 0%, #22c55e 100%);
+  color: var(--color-bg);
+  border: none;
+  border-radius: 10px;
+  padding: 14px var(--space-l);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  margin-top: var(--space-m);
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(74, 222, 128, 0.2);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(74, 222, 128, 0.3);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.form-error {
+  color: #f87171;
+  margin-top: var(--space-m);
+  font-size: 14px;
+  text-align: center;
+  padding: var(--space-s);
+  background-color: rgba(248, 113, 113, 0.1);
+  border-radius: 8px;
+}
+
+.form-link {
+  text-align: center;
+  margin-top: var(--space-l);
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.form-link a {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.form-link a:hover {
+  text-decoration: underline;
+}
+
+/* Статусы */
+.import-status {
+  margin-top: var(--space-m);
+  font-size: 14px;
+  text-align: center;
+}
+
+.import-status--info {
+  color: var(--color-muted);
+}
+
+.import-status--ok {
+  color: var(--color-accent);
+}
+
+.import-status--error {
+  color: #f87171;
+}
+
+.loading,
+.empty {
+  color: var(--color-muted);
+  text-align: center;
+  padding: var(--space-l);
+}
